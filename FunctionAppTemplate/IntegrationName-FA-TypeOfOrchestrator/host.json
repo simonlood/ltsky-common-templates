@@ -1,0 +1,20 @@
+{
+  "version": "2.0",
+  "logging": {
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "maxTelemetryItemsPerSecond": 1,
+        "excludedTypes": "Exception;Trace;Request"
+      }
+    },
+    "enableLiveMetrics": false,
+    "enableDependencyTracking": false,
+    "enablePerformanceCountersCollection": false,
+    "logLevel": {
+      "Default": "Warning",
+      "Host.Results": "Information",
+      "IntegrationName_FA_TypeOfOrchestrator.Functions.GreetFunction": "Information"
+    }
+  }
+}

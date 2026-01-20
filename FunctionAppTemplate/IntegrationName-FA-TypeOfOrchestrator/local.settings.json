@@ -1,0 +1,11 @@
+{
+    "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "IFSServiceUri": "https://test-ifs-service-webapi.azurewebsites.net/v1/",
+    "x-api-key": "TEST-IFS-230a4a71-c112-4c54-b430-eb17f015eef2",
+    "ConsumerId": "Guid-Id", // init a guid
+    "ConsumerName": "FunctionAppName" // change to name
+  }
+}
